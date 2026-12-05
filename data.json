@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T21:05:23+08:00",
- "count": 1112,
+ "updated_at": "2026-12-06T05:27:14+08:00",
+ "count": 1103,
  "added": 1,
  "focus_categories": [
   "检验科"
@@ -9026,7 +9026,7 @@
    "subcat": "",
    "city": "北京",
    "id": "083539d64b11",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9044,7 +9044,7 @@
    "subcat": "",
    "city": "北京",
    "id": "8ba89f958790",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9062,7 +9062,7 @@
    "subcat": "",
    "city": "北京",
    "id": "c8a8d5de9088",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9082,7 +9082,7 @@
    "subcat": "",
    "city": "北京",
    "id": "98651b69b3da",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9102,7 +9102,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "57f0e60e7f44",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9120,7 +9120,7 @@
    "subcat": "",
    "city": "北京",
    "id": "5ce8eaa5b661",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -9138,7 +9138,7 @@
    "subcat": "",
    "city": "北京",
    "id": "b3401870d865",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-05T18:56:45+08:00"
   },
   {
@@ -12697,8 +12697,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
+   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -12710,9 +12710,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "d046046c2b9b",
+   "id": "c9903e4a2318",
    "status": "已截止",
-   "fetched_at": "2026-12-05T21:05:09+08:00"
+   "fetched_at": "2026-12-06T05:26:57+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
@@ -22025,177 +22025,6 @@
    "subcat": "",
    "city": "北京",
    "id": "0ca6d77e7e5f",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "便携式彩色多普勒超声诊断系统2026-JQ06-W3232项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30066.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "影像设备",
-   "tags": [
-    "影像设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "2919ff76f07d",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "空气波压力循环治疗仪2026-JQ06-W3222项目延期公告",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30065.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[延期公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "0d8c8b6e6a84",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "耳声发射仪2026-JQ06-W3208项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30064.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "8f9855c84688",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "全自动阴道微生态评价系统2026-JQ06-W3122项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30062.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "438ada461e24",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "全自动尿液分析仪2026-JQ06-W3201项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30061.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "检验科",
-   "tags": [
-    "检验科"
-   ],
-   "subcat": "临检",
-   "city": "北京",
-   "id": "37a61fdabd6a",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "胰胆成像控制器2026-JQ06-W3155项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30060.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "3eca55af5d14",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "放射设备安装前后放射性职业病危害评价2026-JQ06-F3057项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30057.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "影像设备",
-   "tags": [
-    "影像设备",
-    "医疗设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "7317cccaf88d",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "放射工作人员职业病体检2026-JQ06-F3056项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30056.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "影像设备",
-   "tags": [
-    "影像设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "8c7b7c192458",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "脊髓刺激患者程控充电器、植入式脊髓刺激电极、植入式脊髓刺激延伸导线、植入式可充电脊髓刺激器项目成交结果更正公示（2025-JQ06-H3006～H3009）",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30053.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-07",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[变更公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "39919a31939b",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
