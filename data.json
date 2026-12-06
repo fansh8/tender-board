@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T19:34:42+08:00",
- "count": 1103,
+ "updated_at": "2026-12-07T04:04:29+08:00",
+ "count": 1097,
  "added": 1,
  "focus_categories": [
   "检验科"
@@ -8541,7 +8541,7 @@
    "subcat": "分子诊断",
    "city": "北京",
    "id": "8232012dad3f",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-06T17:26:31+08:00"
   },
   {
@@ -12697,8 +12697,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
+   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -12710,9 +12710,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "c9903e4a2318",
+   "id": "d046046c2b9b",
    "status": "已截止",
-   "fetched_at": "2026-12-06T19:34:26+08:00"
+   "fetched_at": "2026-12-07T04:04:15+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
@@ -21910,121 +21910,6 @@
    "subcat": "",
    "city": "北京",
    "id": "8162816c64bf",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "网络设备维保谈判邀请函（第二次）（2026-JQ06-F3042）",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30083.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "设备维保",
-   "tags": [
-    "设备维保",
-    "医疗设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "ffb81da1bb8c",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "全自动包药机维保2026-JQ06-F5070单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30082.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "设备维保",
-   "tags": [
-    "设备维保"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "8a51660cb0ba",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "制剂生产中药饮片采购项目2026-JQ06-W3241项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30078.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "ca3ad2d5406e",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "全自动血细胞分析仪2026-JQ06-W3238项目延期公告",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30075.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[延期公告]",
-   "category": "检验科",
-   "tags": [
-    "检验科"
-   ],
-   "subcat": "检验试剂（通用）",
-   "city": "北京",
-   "id": "fa72a125475a",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "制剂生产外包装材料采购项目谈判邀请函（2026-JQ06-W3240）",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30072.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "03633988cd45",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "废液处理服务2026-JQ06-F3055项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30051.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-08",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "0ca6d77e7e5f",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
