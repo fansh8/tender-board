@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07T10:01:23+08:00",
- "count": 1097,
- "added": 1,
+ "updated_at": "2026-12-07T19:23:16+08:00",
+ "count": 1101,
+ "added": 5,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,93 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京市红十字血液中心物业服务招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/013578f40c494f8582b856faf3feab8e.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市红十字血液中心",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": true,
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "3c310a67f084",
+   "status": "进行中",
+   "fetched_at": "2026-12-07T19:23:07+08:00",
+   "budget": "588.682776万元",
+   "deadline": "2026-12-28 09:30"
+  },
+  {
+   "title": "[公开]2027年北京市药品检验研究院职工食堂食材采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/746204144286412a94e35caf61d5e293.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市药品检验研究院（北京市疫苗检验中心）",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "后勤服务"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "f95fddfde79c",
+   "status": "进行中",
+   "fetched_at": "2026-12-07T19:23:07+08:00",
+   "budget": "198万元",
+   "deadline": "2026-12-28 09:30"
+  },
+  {
+   "title": "[公开]北京市疾病预防控制中心公共卫生危害因素监测与干预项目试剂耗材采购项目公开招标...",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/c8826e97cfbd486a8821f493c36a8aad.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市疾病预防控制中心",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "低值耗材"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "e87220a0221b",
+   "status": "进行中",
+   "fetched_at": "2026-12-07T19:23:07+08:00",
+   "budget": "328.047678万元",
+   "deadline": "2026-12-28 09:30"
+  },
+  {
+   "title": "[大兴区]北京市大兴区瀛海镇社区卫生服务中心医用试剂耗材采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/88bc8280ebe04730bc581b2fce7bbce5.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市大兴区瀛海镇社区卫生服务中心",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "低值耗材"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "52399c52cf4e",
+   "status": "进行中",
+   "fetched_at": "2026-12-07T19:23:07+08:00",
+   "budget": "746.85662万元",
+   "deadline": "2026-12-28 09:30"
+  },
   {
    "title": "三维标测导管、三维定位参考电极、一次性使用心脏脉冲电场消融导管、一次性使用心脏脉冲电场消融导管、一次性使用可调弯导管鞘、一次性使用磁定位心脏脉冲电场消融导管、一次性使用磁定位心脏脉冲电场消融导管、毛细管电泳槽、毛细管电泳槽、毛细管电泳槽、毛细管电泳槽、毛细管电泳槽、毛细管电泳槽项目单一来源公示(2026-JQ06-H5017、2026-JQ06-H5018、2026-JQ06-H5019、2026-JQ06-H5020、2026-JQ06-H5021、2026-JQ06-H5022、2026-JQ06-H5023、2026-JQ06-H5024、2026-JQ06-H5025、2026-JQ06-H5026、2026-JQ06-H5027、2026-JQ06-H5028、2026-JQ06-H5029)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30765.html",
@@ -2659,7 +2746,7 @@
    "subcat": "",
    "city": "北京",
    "id": "568629a12a6d",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T19:27:16+08:00",
    "budget": "772.069万元",
    "deadline": "2026-12-07 14:00"
@@ -12697,8 +12784,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
+   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -12710,9 +12797,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "c9903e4a2318",
+   "id": "d046046c2b9b",
    "status": "已截止",
-   "fetched_at": "2026-12-07T10:01:05+08:00"
+   "fetched_at": "2026-12-07T19:23:07+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
