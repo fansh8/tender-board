@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T19:23:16+08:00",
- "count": 1101,
+ "updated_at": "2026-12-08T08:43:35+08:00",
+ "count": 1103,
  "added": 5,
  "focus_categories": [
   "检验科"
@@ -16,6 +16,78 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "充气升温毯（充气式保温毯）项目谈判邀请函(2026-JQ06-W3401)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30777.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "f64ef6821f5e",
+   "status": "进行中",
+   "fetched_at": "2026-12-08T08:43:26+08:00"
+  },
+  {
+   "title": "二件式造口袋项目招标公告(2026-JQ06-H1008)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30774.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "5201c139e62b",
+   "status": "进行中",
+   "fetched_at": "2026-12-08T08:43:26+08:00"
+  },
+  {
+   "title": "检伤分类机器人系统集成项目谈判邀请函(2026-JQ06-F3078)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30768.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "9e145ecbe514",
+   "status": "进行中",
+   "fetched_at": "2026-12-08T08:43:26+08:00"
+  },
+  {
+   "title": "高性能图形工作站谈判邀请函（二次）2026-JQ06-W3280",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30766.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-07",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "b83556ee7c65",
+   "status": "进行中",
+   "fetched_at": "2026-12-08T08:43:26+08:00"
+  },
   {
    "title": "[公开]北京市红十字血液中心物业服务招标公告",
    "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/013578f40c494f8582b856faf3feab8e.htm",
@@ -5173,7 +5245,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "0ff606b94a1c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T19:49:43+08:00",
    "budget": "1300万元",
    "deadline": "2026-12-08 08:00"
@@ -5214,7 +5286,7 @@
    "subcat": "",
    "city": "北京",
    "id": "74e61bc768df",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T18:58:38+08:00",
    "budget": "660万元",
    "deadline": "2026-12-08 08:00"
@@ -5398,7 +5470,7 @@
    "subcat": "",
    "city": "北京",
    "id": "4c5101a9641b",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T15:06:22+08:00",
    "budget": "1108.6万元",
    "deadline": "2026-12-08 08:00"
@@ -12784,8 +12856,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
+   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -12797,9 +12869,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "d046046c2b9b",
+   "id": "c9903e4a2318",
    "status": "已截止",
-   "fetched_at": "2026-12-07T19:23:07+08:00"
+   "fetched_at": "2026-12-08T08:43:26+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
@@ -21957,46 +22029,6 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "e9d26a59d41f",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "编织机设备（包括分卷机，并丝机等配套仪器）2026-JQ06-W3165项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30086.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-09",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "医疗设备",
-   "tags": [
-    "医疗设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "7d494d088862",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "编织机设备（包括分卷机，并丝机等配套仪器） 废标公示（2026-JQ06-W3165）",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30085.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-09",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "医疗设备",
-   "tags": [
-    "医疗设备"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "8162816c64bf",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
