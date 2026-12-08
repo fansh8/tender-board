@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T19:44:49+08:00",
- "count": 1117,
- "added": 15,
+ "updated_at": "2026-12-09T07:19:15+08:00",
+ "count": 1113,
+ "added": 1,
  "focus_categories": [
   "检验科"
  ],
@@ -13132,8 +13132,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
+   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -13145,9 +13145,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "d046046c2b9b",
+   "id": "c9903e4a2318",
    "status": "已截止",
-   "fetched_at": "2026-12-08T19:44:36+08:00"
+   "fetched_at": "2026-12-09T07:19:02+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
@@ -22229,82 +22229,6 @@
    "subcat": "",
    "city": "北京",
    "id": "26c2ea13faa6",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "工程设计服务项目2026-JQ06-F3054项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30101.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-10",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "03f225b1d2bf",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "8通道便携式fNIRS2026-JQ06-W3236项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30100.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-10",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "93ce8e93148d",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "牙科综合治疗台项目谈判邀请函2026-JQ06-W3215第二次",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30099.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-10",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "口腔",
-   "tags": [
-    "口腔"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "340c6acf009a",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "粪便有形成分分析仪谈判邀请函（第二次）(2026-JQ06-W3100)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30096.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-10",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "检验科",
-   "tags": [
-    "检验科"
-   ],
-   "subcat": "检验试剂（通用）",
-   "city": "北京",
-   "id": "e9d26a59d41f",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
