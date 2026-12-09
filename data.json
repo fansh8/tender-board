@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-09T07:19:15+08:00",
- "count": 1113,
- "added": 1,
+ "updated_at": "2026-12-09T15:51:59+08:00",
+ "count": 1121,
+ "added": 9,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,167 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "血气分析仪项目谈判邀请函(2026-JQ06-W3015)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30795.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "检验科",
+   "tags": [
+    "检验科"
+   ],
+   "subcat": "血气与电解质",
+   "city": "北京",
+   "id": "153834e3eb1e",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00"
+  },
+  {
+   "title": "卫生被服洗涤项目项目延期公告(2026-JQ06-F3060)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30793.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[延期公告]",
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "22d2885186d0",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00"
+  },
+  {
+   "title": "数据库容灾平台硬件升级项目谈判邀请函(2026-JQ06-W3364)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30792.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "4a67b57757c3",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00"
+  },
+  {
+   "title": "8M医用显示器项目谈判邀请函(2026-JQ06-W3365)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30790.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "32a8183b13c8",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00"
+  },
+  {
+   "title": "[公开]首都医科大学宣武医院信息化基础设施运维项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/5fc5b91ecfb14fba83ddae02d6b55dc7.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学宣武医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗信息化",
+   "tags": [
+    "医疗信息化"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "574a938593f8",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00",
+   "budget": "160万元",
+   "deadline": "2026-12-30 13:30"
+  },
+  {
+   "title": "[公开]北京市结核病胸部肿瘤研究所2026年改革与发展项目(试剂耗材)（04包）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/c9e78591e1434494a9a2856e6d43309f.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市结核病胸部肿瘤研究所",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "低值耗材"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "ef020c3d6a12",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00",
+   "budget": "60.546万元",
+   "deadline": "2026-12-30 10:00"
+  },
+  {
+   "title": "[公开]北京安贞医院球管维保购置项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/c83c7fe70f384df98cdc2bd3d8c00bab.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京安贞医院",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": true,
+   "category": "设备维保",
+   "tags": [
+    "设备维保"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "0ac4e75c20e4",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00",
+   "budget": "142万元",
+   "deadline": "2026-12-30 14:00"
+  },
+  {
+   "title": "[丰台区]2026年医疗设备购置（二次）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/9250fff5c5bd4190b0caadd1be9e7a95.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市丰台区西罗园社区卫生服务中心",
+   "publish_date": "2026-12-09",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "8d3249e9d5b6",
+   "status": "进行中",
+   "fetched_at": "2026-12-09T15:51:46+08:00",
+   "budget": "107.38万元",
+   "deadline": "2026-12-30 09:30"
+  },
   {
    "title": "一次性双极射频等离子体手术电极、一次性双极射频等离子体手术电极、CD127检测试剂（流式细胞仪法-PC7）、CD4检测试剂（流式细胞仪法-PC5.5）、CD25检测试剂（流式细胞仪法-PE）、游离三碘甲状腺原氨酸测定试剂盒(化学发光法)、总甲状腺素测定试剂盒(化学发光法)、测序反应通用试剂盒（测序法）、核酸提取或纯化试剂、待测物清洗液/洗脱液、缓冲液项目单一来源公示(2026-JQ06-H5010、2026-JQ06-H5011、2026-JQ06-H5036、2026-JQ06-H5037、2026-JQ06-H5038、2026-JQ06-H5039、2026-JQ06-H5040、2026-JQ06-H5041、2026-JQ06-H5042、2026-JQ06-H5043、2026-JQ06-H5047)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30786.html",
@@ -5186,7 +5347,7 @@
    "subcat": "",
    "city": "北京",
    "id": "0d955a8153e8",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "2358.6万元",
    "deadline": "2026-12-09 09:00"
@@ -5207,7 +5368,7 @@
    "subcat": "",
    "city": "北京",
    "id": "aa6233a02211",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "331万元",
    "deadline": "2026-12-09 09:00"
@@ -5266,7 +5427,7 @@
    "subcat": "",
    "city": "北京",
    "id": "a82c91d5024c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "475.898387万元",
    "deadline": "2026-12-09 09:30"
@@ -5287,7 +5448,7 @@
    "subcat": "",
    "city": "北京",
    "id": "683a5bffdcab",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "240万元",
    "deadline": "2026-12-09 09:30"
@@ -5306,7 +5467,7 @@
    "subcat": "",
    "city": "北京",
    "id": "67ad008d92b5",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "120万元",
    "deadline": "2026-12-09 09:00"
@@ -5325,7 +5486,7 @@
    "subcat": "",
    "city": "北京",
    "id": "c68ad2a63bc5",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T18:58:42+08:00",
    "budget": "250万元",
    "deadline": "2026-12-09 09:00"
@@ -5346,7 +5507,7 @@
    "subcat": "",
    "city": "北京",
    "id": "a980cae096ec",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T15:06:13+08:00",
    "budget": "170万元",
    "deadline": "2026-12-09 13:30"
@@ -5367,7 +5528,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "6d4f89c9f5b3",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T12:31:25+08:00",
    "budget": "40.1647万元",
    "deadline": "2026-12-09 09:00"
@@ -5388,7 +5549,7 @@
    "subcat": "",
    "city": "北京",
    "id": "e0ee7a3da575",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-18T12:31:25+08:00",
    "budget": "512万元",
    "deadline": "2026-12-09 08:30"
@@ -5540,7 +5701,7 @@
    "subcat": "",
    "city": "北京",
    "id": "8cbadffc2f48",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T18:58:38+08:00",
    "budget": "912.4万元",
    "deadline": "2026-12-09 11:30"
@@ -5606,7 +5767,7 @@
    "subcat": "",
    "city": "北京",
    "id": "50c8743aac98",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T18:58:38+08:00",
    "budget": "225万元",
    "deadline": "2026-12-09 13:30"
@@ -5625,7 +5786,7 @@
    "subcat": "",
    "city": "北京",
    "id": "d4b745f642e0",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T18:58:38+08:00",
    "budget": "155万元",
    "deadline": "2026-12-09 14:00"
@@ -5724,7 +5885,7 @@
    "subcat": "",
    "city": "北京",
    "id": "592515c335e4",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T15:06:22+08:00",
    "budget": "50万元",
    "deadline": "2026-12-09 09:00"
@@ -5767,7 +5928,7 @@
    "subcat": "",
    "city": "北京",
    "id": "8af42586bc60",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-17T15:06:22+08:00",
    "budget": "354.3万元",
    "deadline": "2026-12-09 09:00"
@@ -6144,7 +6305,7 @@
    "subcat": "",
    "city": "北京",
    "id": "d0fb1d110d88",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T16:30:54+08:00",
    "budget": "226.148532万元",
    "deadline": "2026-12-09 13:30"
@@ -13132,8 +13293,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
+   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -13145,9 +13306,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "c9903e4a2318",
+   "id": "d046046c2b9b",
    "status": "已截止",
-   "fetched_at": "2026-12-09T07:19:02+08:00"
+   "fetched_at": "2026-12-09T15:51:46+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
