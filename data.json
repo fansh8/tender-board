@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:46:22+08:00",
+ "updated_at": "2026-12-13T12:05:42+08:00",
  "count": 1148,
  "added": 1,
  "focus_categories": [
@@ -7318,7 +7318,7 @@
    "subcat": "",
    "city": "北京",
    "id": "13673afb4481",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-13T17:54:41+08:00"
   },
   {
@@ -7336,7 +7336,7 @@
    "subcat": "",
    "city": "北京",
    "id": "0a505161401d",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -7354,7 +7354,7 @@
    "subcat": "",
    "city": "北京",
    "id": "3c7bd2929ab1",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -7374,7 +7374,7 @@
    "subcat": "",
    "city": "北京",
    "id": "0a4dafe9e851",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -7392,7 +7392,7 @@
    "subcat": "",
    "city": "北京",
    "id": "76f1205fe4ee",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -7410,7 +7410,7 @@
    "subcat": "",
    "city": "北京",
    "id": "7231980497bb",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -7428,7 +7428,7 @@
    "subcat": "",
    "city": "北京",
    "id": "1fc0db889f42",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-12T18:57:19+08:00"
   },
   {
@@ -14003,8 +14003,8 @@
    "deadline": "2026-11-23"
   },
   {
-   "title": "样本稀释液2025-JQ06-H5569项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30414.html",
+   "title": "样本稀释液2025-JQ06-H5570项目单一来源公示",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30415.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -14016,9 +14016,9 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "c9903e4a2318",
+   "id": "d046046c2b9b",
    "status": "已截止",
-   "fetched_at": "2026-12-12T19:46:07+08:00"
+   "fetched_at": "2026-12-13T12:05:27+08:00"
   },
   {
    "title": "电子内窥镜图像处理系统2026-JQ06-W3268项目谈判邀请函",
