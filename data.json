@@ -1,11 +1,23 @@
 {
- "updated_at": "2026-12-14T03:25:19+08:00",
- "count": 1144,
+ "updated_at": "2026-12-14T16:44:51+08:00",
+ "count": 1145,
  "added": 1,
  "focus_categories": [
   "检验科"
  ],
  "errors": [
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-2.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-3.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-4.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-5.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-6.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-7.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-8.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-9.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-10.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-11.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+  "https://zbcg.301hospital.com.cn/Admin-Portal-proclamation-type-1-page_num-20-p-12.html: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
   "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/: HTTPError HTTP Error 403: Forbidden",
   "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/index_1.htm: HTTPError HTTP Error 403: Forbidden",
   "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/index_2.htm: HTTPError HTTP Error 403: Forbidden",
@@ -16,6 +28,25 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[石景山区]石景山医院机房数据中心虚拟化平台扩容采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/dfab754470a74afc9416b68b1fc71344.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市石景山医院",
+   "publish_date": "2026-12-14",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "e6a55aaf828f",
+   "status": "进行中",
+   "fetched_at": "2026-12-14T16:44:37+08:00",
+   "budget": "165万元",
+   "deadline": "2027-01-05 09:00"
+  },
   {
    "title": "2026年医疗用打印机更新项目谈判邀请函(2026-JQ06-W3408)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30833.html",
@@ -3083,7 +3114,7 @@
    "subcat": "",
    "city": "北京",
    "id": "a784a5a17817",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-01T00:02:59+08:00",
    "budget": "47.5万元",
    "deadline": "2026-12-14 09:00"
@@ -5004,7 +5035,7 @@
    "subcat": "",
    "city": "北京",
    "id": "9f4a665d3989",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "538.6万元",
    "deadline": "2026-12-14 09:30"
@@ -5046,7 +5077,7 @@
    "subcat": "",
    "city": "北京",
    "id": "611bd226f95d",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "340万元",
    "deadline": "2026-12-14 09:00"
@@ -5067,7 +5098,7 @@
    "subcat": "",
    "city": "北京",
    "id": "0187aabe9b8d",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "5700万元",
    "deadline": "2026-12-14 09:00"
@@ -5088,7 +5119,7 @@
    "subcat": "",
    "city": "北京",
    "id": "b17616bc8edd",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "90万元",
    "deadline": "2026-12-14 09:00"
@@ -5109,7 +5140,7 @@
    "subcat": "",
    "city": "北京",
    "id": "bb5323b95475",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "3022万元",
    "deadline": "2026-12-14 09:30"
@@ -5172,7 +5203,7 @@
    "subcat": "",
    "city": "北京",
    "id": "e2d7f914ad1b",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00",
    "budget": "111.1044万元",
    "deadline": "2026-12-14 13:30"
@@ -5191,7 +5222,7 @@
    "subcat": "",
    "city": "北京",
    "id": "330fe291550c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T15:35:21+08:00",
    "budget": "551.07万元",
    "deadline": "2026-12-14 13:30"
@@ -5210,7 +5241,7 @@
    "subcat": "",
    "city": "北京",
    "id": "35924f91348a",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T18:57:01+08:00",
    "budget": "751.6万元",
    "deadline": "2026-12-14 09:00"
@@ -5334,7 +5365,7 @@
    "subcat": "",
    "city": "北京",
    "id": "beefcf45b72b",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T18:57:01+08:00",
    "budget": "120.912万元",
    "deadline": "2026-12-14 09:30"
