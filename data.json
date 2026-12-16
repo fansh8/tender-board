@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16T22:04:02+08:00",
- "count": 1197,
- "added": 31,
+ "updated_at": "2026-12-17T06:18:29+08:00",
+ "count": 1196,
+ "added": 0,
  "focus_categories": [
   "检验科"
  ],
@@ -8032,7 +8032,7 @@
    "subcat": "",
    "city": "北京",
    "id": "53ef7fd3637e",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8050,7 +8050,7 @@
    "subcat": "",
    "city": "北京",
    "id": "23c8c0ab9412",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8070,7 +8070,7 @@
    "subcat": "",
    "city": "北京",
    "id": "ed69c4ce04c0",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8088,7 +8088,7 @@
    "subcat": "",
    "city": "北京",
    "id": "25f6aa521da3",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8106,7 +8106,7 @@
    "subcat": "",
    "city": "北京",
    "id": "b50b7b0e393c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8124,7 +8124,7 @@
    "subcat": "",
    "city": "北京",
    "id": "317c2319266a",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -8142,7 +8142,7 @@
    "subcat": "",
    "city": "北京",
    "id": "a27e5ea77a3f",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-16T19:46:55+08:00"
   },
   {
@@ -23887,24 +23887,6 @@
    "subcat": "",
    "city": "北京",
    "id": "93d940951485",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "磁刺激仪2026-JQ06-W3220谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30161.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-18",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "386334815524",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
