@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-17T10:43:51+08:00",
- "count": 1200,
- "added": 5,
+ "updated_at": "2026-12-17T17:26:29+08:00",
+ "count": 1202,
+ "added": 3,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,69 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "source": "301医院招标采购网",
+   "region": "北京",
+   "purchaser": "解放军总医院",
+   "publish_date": "2026-12-17",
+   "address": "北京",
+   "enrich": false,
+   "notice_type": "[招标公告]",
+   "category": "手术麻醉ICU",
+   "tags": [
+    "手术麻醉ICU"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "7b4178ed2b25",
+   "status": "进行中",
+   "fetched_at": "2026-12-17T17:26:11+08:00"
+  },
+  {
+   "title": "[公开]北京天坛医院净化区域设备运行维保公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/7540e25edc864cbe8ae3416f2cfb40cb.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京天坛医院",
+   "publish_date": "2026-12-17",
+   "address": "北京",
+   "enrich": true,
+   "category": "设备维保",
+   "tags": [
+    "设备维保",
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "e05fcb4c45ac",
+   "status": "进行中",
+   "fetched_at": "2026-12-17T17:26:11+08:00",
+   "budget": "488.8万元",
+   "deadline": "2027-01-07 10:00"
+  },
+  {
+   "title": "[昌平区]2027年昌平区农村供水消毒设施、蓄水池等供水设施维护工作公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/ae3d40df737d4e2f8a526307ca9aaf90.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市昌平区水务局本级",
+   "publish_date": "2026-12-17",
+   "address": "北京",
+   "enrich": true,
+   "category": "消毒供应",
+   "tags": [
+    "消毒供应"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "adaab4293303",
+   "status": "进行中",
+   "fetched_at": "2026-12-17T17:26:11+08:00",
+   "budget": "811.298617万元",
+   "deadline": "2027-01-08 09:00"
+  },
   {
    "title": "心电图机项目谈判邀请函(2026-JQ06-W3488)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30919.html",
@@ -51,26 +114,6 @@
    "subcat": "",
    "city": "北京",
    "id": "53fc0caee3b8",
-   "status": "进行中",
-   "fetched_at": "2026-12-17T10:43:33+08:00"
-  },
-  {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-12-17",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "手术麻醉ICU",
-   "tags": [
-    "手术麻醉ICU"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "3a1e9c863f97",
    "status": "进行中",
    "fetched_at": "2026-12-17T10:43:33+08:00"
   },
@@ -5391,7 +5434,7 @@
    "subcat": "",
    "city": "北京",
    "id": "a17034ab0afd",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T19:27:16+08:00",
    "budget": "338.518万元",
    "deadline": "2026-12-17 13:30"
