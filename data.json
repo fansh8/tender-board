@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T12:36:21+08:00",
- "count": 1227,
+ "updated_at": "2026-12-18T19:00:55+08:00",
+ "count": 1230,
  "added": 4,
  "focus_categories": [
   "检验科"
@@ -16,6 +16,65 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[磋商]首都医科大学附属北京儿童医院核磁三室装修项目竞争性磋商公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/2e098426284d482a82186ff14e2461d4.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京儿童医院",
+   "publish_date": "2026-12-18",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "481b24f41020",
+   "status": "进行中",
+   "fetched_at": "2026-12-18T19:00:36+08:00",
+   "budget": "396万元",
+   "deadline": "2026-12-31 09:30"
+  },
+  {
+   "title": "[大兴区]自有资金-人员公用支出其他医药品采购项目（第一包）（第二包）（第三包）（第四包）（第五包）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/773f5b7bed074f348aeca2b2eb4edc03.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市大兴区妇幼保健院",
+   "publish_date": "2026-12-18",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "319200a83f59",
+   "status": "进行中",
+   "fetched_at": "2026-12-18T19:00:36+08:00",
+   "budget": "226.68995万元",
+   "deadline": "2027-01-11 09:00"
+  },
+  {
+   "title": "[海淀区]北京市中关村医院其他医疗卫生服务（保洁）采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/d1d1b9e4d2554e29b78e95f49cbf0c8e.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市中关村医院",
+   "publish_date": "2026-12-18",
+   "address": "北京",
+   "enrich": true,
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "8dcb3319e0a2",
+   "status": "进行中",
+   "fetched_at": "2026-12-18T19:00:36+08:00",
+   "budget": "350.24万元",
+   "deadline": "2027-01-08 14:00"
+  },
   {
    "title": "[磋商]宣武医院雨、污水系统定期清洗项目竞争性磋商公告",
    "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/44bb94ba30bc47f58d759a05f1f3cd3e.htm",
@@ -79,8 +138,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -94,9 +153,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-18T12:36:04+08:00"
+   "fetched_at": "2026-12-18T19:00:36+08:00"
   },
   {
    "title": "腹膜透析机项目谈判邀请函(2026-JQ06-W3403)",
@@ -5328,7 +5387,7 @@
    "subcat": "",
    "city": "北京",
    "id": "d1183e04d362",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-27T19:22:25+08:00",
    "budget": "30万元",
    "deadline": "2026-12-18 13:30"
