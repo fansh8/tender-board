@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T23:09:00+08:00",
- "count": 1240,
+ "updated_at": "2026-12-21T03:30:41+08:00",
+ "count": 1237,
  "added": 1,
  "focus_categories": [
   "检验科"
@@ -501,8 +501,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -516,9 +516,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-20T23:08:41+08:00"
+   "fetched_at": "2026-12-21T03:30:23+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -7702,7 +7702,7 @@
    "subcat": "",
    "city": "北京",
    "id": "22ee10f493b2",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T17:56:36+08:00"
   },
   {
@@ -7723,7 +7723,7 @@
    "subcat": "",
    "city": "北京",
    "id": "b3043b9706fb",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T17:56:36+08:00"
   },
   {
@@ -7741,7 +7741,7 @@
    "subcat": "",
    "city": "北京",
    "id": "fd6662ad5eb8",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T17:56:36+08:00"
   },
   {
@@ -7759,7 +7759,7 @@
    "subcat": "",
    "city": "北京",
    "id": "9dbc5e08f6ac",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T17:56:36+08:00"
   },
   {
@@ -7777,7 +7777,7 @@
    "subcat": "",
    "city": "北京",
    "id": "42b068be9478",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-20T17:56:36+08:00"
   },
   {
@@ -24685,62 +24685,6 @@
    "subcat": "",
    "city": "北京",
    "id": "47e1c28f0226",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "空气波压力循环治疗仪谈判邀请函（2026-JQ06-W3222）(二次)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30189.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-22",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "bbc55d688a0e",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "多参数监护仪项目谈判邀请函2026-JQ06-W3247",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30188.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-22",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "手术麻醉ICU",
-   "tags": [
-    "手术麻醉ICU"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "fb35c646f930",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "电动动力系统2026-JQ06-W3179项目延期公告",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30181.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-22",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[延期公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "3e60c4ba86ac",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
