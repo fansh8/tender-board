@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T23:40:51+08:00",
- "count": 1266,
- "added": 14,
+ "updated_at": "2026-12-23T05:18:02+08:00",
+ "count": 1261,
+ "added": 1,
  "focus_categories": [
   "检验科"
  ],
@@ -1062,8 +1062,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -1077,9 +1077,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-22T23:40:30+08:00"
+   "fetched_at": "2026-12-23T05:17:43+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -25150,102 +25150,6 @@
    "subcat": "免疫检验",
    "city": "北京",
    "id": "e0f87e7a9e4f",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "购买研究生线上课程2026-JQ06-F5072项目单一来源公示",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30211.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-24",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "d2b1d5c0e757",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "牙科综合治疗台项目成交公示2026-JQ06-W3215",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30199.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-24",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "口腔",
-   "tags": [
-    "口腔"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "e8dbd9fe7149",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "凝血功能+血小板功能动态检测仪2025-JQ06-W3530项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30197.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-24",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "检验科",
-   "tags": [
-    "检验科"
-   ],
-   "subcat": "凝血与血栓",
-   "city": "北京",
-   "id": "6075be21c185",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "智能针灸推拿全身训练系统谈判邀请函（2026-JQ06-W3246）",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30196.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-24",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "其他",
-   "tags": [],
-   "subcat": "",
-   "city": "北京",
-   "id": "cea663d8c44c",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "卫生被服洗涤项目2026-JQ06-F3060项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30195.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-24",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "后勤服务",
-   "tags": [
-    "后勤服务"
-   ],
-   "subcat": "",
-   "city": "北京",
-   "id": "1ebac2e8efcc",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
