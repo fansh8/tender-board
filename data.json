@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22T02:45:22+08:00",
+ "updated_at": "2026-12-22T09:15:48+08:00",
  "count": 1252,
- "added": 11,
+ "added": 1,
  "focus_categories": [
   "检验科"
  ],
@@ -791,8 +791,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -806,9 +806,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "3a1e9c863f97",
+   "id": "7b4178ed2b25",
    "status": "进行中",
-   "fetched_at": "2026-12-22T02:45:04+08:00"
+   "fetched_at": "2026-12-22T09:15:32+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -5028,7 +5028,7 @@
    "subcat": "输血与血库",
    "city": "北京",
    "id": "bdd82857d4f6",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00",
    "budget": "126.336万元",
    "deadline": "2026-12-22 09:00"
@@ -5291,7 +5291,7 @@
    "subcat": "",
    "city": "北京",
    "id": "56c3d7392de4",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-02T12:54:03+08:00",
    "budget": "1000万元",
    "deadline": "2026-12-22 08:00"
@@ -5373,7 +5373,7 @@
    "subcat": "",
    "city": "北京",
    "id": "55484d3afa83",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-02T12:54:03+08:00",
    "budget": "240万元",
    "deadline": "2026-12-22 09:00"
@@ -6123,7 +6123,7 @@
    "subcat": "",
    "city": "北京",
    "id": "e2dbc95672df",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-27T19:22:25+08:00",
    "budget": "261.112068万元",
    "deadline": "2026-12-22 09:00"
