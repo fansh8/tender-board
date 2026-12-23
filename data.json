@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T09:38:08+08:00",
- "count": 1261,
- "added": 1,
+ "updated_at": "2026-12-23T16:31:24+08:00",
+ "count": 1263,
+ "added": 3,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,48 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[通州区]首都医科大学附属北京潞河医院肿瘤科等重点专科设备采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/9c83f990fb324a13b8779006c34d7b76.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京潞河医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "3996300a1434",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T16:31:04+08:00",
+   "budget": "223.5万元",
+   "deadline": "2027-01-13 09:30"
+  },
+  {
+   "title": "[海淀区]北京市海淀医院医用织物洗涤租赁服务项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/506a91dca9ee482885052f3f1313faec.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市海淀医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "6b665e855bc5",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T16:31:04+08:00",
+   "budget": "360万元",
+   "deadline": "2027-01-13 14:00"
+  },
   {
    "title": "光源线（光缆、镜端接头、面板接头）项目单一来源公示(2026-JQ06-W5034)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31011.html",
@@ -1062,8 +1104,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -1077,9 +1119,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-23T09:37:47+08:00"
+   "fetched_at": "2026-12-23T16:31:04+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -5665,7 +5707,7 @@
    "subcat": "",
    "city": "北京",
    "id": "1e9a9c85cd10",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-02T12:54:03+08:00",
    "budget": "291.3859万元",
    "deadline": "2026-12-23 13:30"
