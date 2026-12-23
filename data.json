@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T16:31:24+08:00",
- "count": 1263,
- "added": 3,
+ "updated_at": "2026-12-24T00:00:01+08:00",
+ "count": 1273,
+ "added": 11,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,218 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京市属医院2026年医用设备集中带量采购体外诊断与辅助设备组（第一批）手术显微镜1等公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/1c2719c349214b7fb16ffe17fa91e19d.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京天坛医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "医疗设备"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "ab5780ab4776",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "3194万元",
+   "deadline": "2027-01-14 09:00"
+  },
+  {
+   "title": "[公开]2026年北京同仁医院医用设备购置项目（一）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/0bb8409c0f2149b49f96495cc568bdb8.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京同仁医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "cc0c47fb1dc8",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "90万元",
+   "deadline": "2027-01-13 09:30"
+  },
+  {
+   "title": "[公开]友谊医院2026年度心脏外科专项医用设备购置招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/d9877f566ba845ffa440e092da367068.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京友谊医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "dc5b71a04d0c",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "350万元",
+   "deadline": "2027-01-13 09:30"
+  },
+  {
+   "title": "[公开]北京安贞医院监测类医用设备购置项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/e75c230bb7664e7fa66ee29bfe512203.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京安贞医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "651be35ad6c7",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "484万元",
+   "deadline": "2027-01-13 08:30"
+  },
+  {
+   "title": "[公开]实验室运行维护保障经费（医疗器械）-北京市医疗器械检验研究院2027年动物房值守运行和动物饲养服务采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/f04ce7b349b24baab0f80681425cc37a.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市医疗器械检验研究院（北京市医用生物防护装备检验研究中心）",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "医疗设备"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "1766dbbbb200",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "53.5万元",
+   "deadline": "2027-01-13 14:00"
+  },
+  {
+   "title": "[公开]北京安贞医院治疗类医用设备购置项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/60b6ba4b196d4210bede6cd7e323f0c1.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京安贞医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "6917489fcdb9",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "457.1万元",
+   "deadline": "2027-01-13 08:30"
+  },
+  {
+   "title": "[公开]首都医科大学附属北京积水潭医院新龙泽院区布草洗涤服务项目（二次）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/5ad8fc78924e41c0b5f8e3477b1279e2.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京积水潭医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "f48db56ec70b",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "625.6323万元",
+   "deadline": "2027-01-14 09:30"
+  },
+  {
+   "title": "[大兴区]2027年大兴分局办公耗材采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/9d37c5f9686945b19734d5bac7889317.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市公安局大兴分局（本级）",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "低值耗材",
+   "tags": [
+    "低值耗材"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "493b0b4c5ede",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "500万元",
+   "deadline": "2027-01-14 09:00"
+  },
+  {
+   "title": "[通州区]2026年新华街道社区卫生服务中心医疗设备采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/5a06a0518b2845039852f0d38b7e8a85.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市通州区新华街道社区卫生服务中心",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "992c9393b8d3",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "125.797万元",
+   "deadline": "2027-01-13 09:30"
+  },
+  {
+   "title": "[石景山区]北京市石景山医院医疗设备购置项目（第二批）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/aff0abc0531c47fba55a342e9f8b10ab.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市石景山医院",
+   "publish_date": "2026-12-23",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "b8f4a12f5ca4",
+   "status": "进行中",
+   "fetched_at": "2026-12-23T23:59:41+08:00",
+   "budget": "184.8万元",
+   "deadline": "2027-01-14 09:30"
+  },
   {
    "title": "[通州区]首都医科大学附属北京潞河医院肿瘤科等重点专科设备采购项目公开招标公告",
    "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/9c83f990fb324a13b8779006c34d7b76.htm",
@@ -1104,8 +1316,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -1119,9 +1331,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "3a1e9c863f97",
+   "id": "7b4178ed2b25",
    "status": "进行中",
-   "fetched_at": "2026-12-23T16:31:04+08:00"
+   "fetched_at": "2026-12-23T23:59:41+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -7739,7 +7951,7 @@
    "subcat": "",
    "city": "北京",
    "id": "cddaab732040",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7759,7 +7971,7 @@
    "subcat": "样本前处理与流水线",
    "city": "北京",
    "id": "2b5a419fedfd",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7777,7 +7989,7 @@
    "subcat": "",
    "city": "北京",
    "id": "125014cf151d",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7797,7 +8009,7 @@
    "subcat": "凝血与血栓",
    "city": "北京",
    "id": "8ad6368ea607",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7815,7 +8027,7 @@
    "subcat": "",
    "city": "北京",
    "id": "45803477ecd3",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7835,7 +8047,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "6e44af19ade3",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7856,7 +8068,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "35ed8a4e857a",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7876,7 +8088,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "0882ec17e2d2",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7896,7 +8108,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "c2e7ce5619a8",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7914,7 +8126,7 @@
    "subcat": "",
    "city": "北京",
    "id": "701c48e1f2c0",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
@@ -7935,7 +8147,7 @@
    "subcat": "微生物检验",
    "city": "北京",
    "id": "32201cefdf08",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-23T18:38:22+08:00"
   },
   {
