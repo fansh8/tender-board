@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-24T09:45:22+08:00",
- "count": 1282,
- "added": 10,
+ "updated_at": "2026-12-24T16:30:27+08:00",
+ "count": 1283,
+ "added": 2,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,25 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京市无偿献血宣传纪念品公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/325f17ab2e174ba98020eac6d36066de.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市红十字血液中心",
+   "publish_date": "2026-12-24",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "11bad8ff9186",
+   "status": "进行中",
+   "fetched_at": "2026-12-24T16:30:10+08:00",
+   "budget": "4500万元",
+   "deadline": "2027-01-14 09:30"
+  },
   {
    "title": "一次性等离子刀头项目单一来源公示(2026-JQ06-H5080)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31023.html",
@@ -1491,8 +1510,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -1506,9 +1525,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-24T09:44:58+08:00"
+   "fetched_at": "2026-12-24T16:30:10+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -3444,7 +3463,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "108a8044ae62",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-12T05:47:24+08:00",
    "budget": "129.490996万元",
    "deadline": "2026-12-24 10:00"
@@ -5251,7 +5270,7 @@
    "subcat": "免疫检验",
    "city": "北京",
    "id": "dd758c8d3166",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-04T13:48:16+08:00",
    "budget": "146.2031万元",
    "deadline": "2026-12-24 13:30"
@@ -5272,7 +5291,7 @@
    "subcat": "",
    "city": "北京",
    "id": "f2d05fa81728",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-04T13:48:16+08:00",
    "budget": "349.7万元",
    "deadline": "2026-12-24 14:00"
