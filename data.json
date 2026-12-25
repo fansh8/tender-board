@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T09:38:15+08:00",
- "count": 1301,
- "added": 1,
+ "updated_at": "2026-12-25T16:46:22+08:00",
+ "count": 1303,
+ "added": 3,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,48 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京中医医院零星施工维修服务项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/03cf73c1e8d44b95a4fd10e62741d612.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京中医医院",
+   "publish_date": "2026-12-25",
+   "address": "北京",
+   "enrich": true,
+   "category": "设备维保",
+   "tags": [
+    "设备维保"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "ea2150e72097",
+   "status": "进行中",
+   "fetched_at": "2026-12-25T16:45:59+08:00",
+   "budget": "990万元",
+   "deadline": "2027-01-15 09:00"
+  },
+  {
+   "title": "[公开]2026年首都儿童医学中心医用设备购置项目（通州院区1）第9包（二次）公开招...",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/275ccaae1dd34266b5e51b274149501f.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属首都儿童医学中心",
+   "publish_date": "2026-12-25",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "7f1146a10643",
+   "status": "进行中",
+   "fetched_at": "2026-12-25T16:45:59+08:00",
+   "budget": "576万元",
+   "deadline": "2027-01-15 09:00"
+  },
   {
    "title": "颅内压监测仪项目谈判邀请函(2026-JQ06-W3436)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31041.html",
@@ -1859,8 +1901,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -1874,9 +1916,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-25T09:37:54+08:00"
+   "fetched_at": "2026-12-25T16:45:59+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -5196,7 +5238,7 @@
    "subcat": "凝血与血栓",
    "city": "北京",
    "id": "4479541db94c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-04T22:32:01+08:00",
    "budget": "96.75万元",
    "deadline": "2026-12-25 13:30"
