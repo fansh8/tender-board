@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T23:09:31+08:00",
- "count": 1319,
+ "updated_at": "2026-12-27T03:37:47+08:00",
+ "count": 1318,
  "added": 1,
  "focus_categories": [
   "检验科"
@@ -2225,8 +2225,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -2240,9 +2240,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-26T23:09:06+08:00"
+   "fetched_at": "2026-12-27T03:37:23+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -8224,7 +8224,7 @@
    "subcat": "",
    "city": "北京",
    "id": "9fc83131ff90",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T18:10:24+08:00"
   },
   {
@@ -8242,7 +8242,7 @@
    "subcat": "",
    "city": "北京",
    "id": "910b0552e390",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T18:10:24+08:00"
   },
   {
@@ -8262,7 +8262,7 @@
    "subcat": "",
    "city": "北京",
    "id": "d9305299ad27",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T18:10:24+08:00"
   },
   {
@@ -8282,7 +8282,7 @@
    "subcat": "血气与电解质",
    "city": "北京",
    "id": "59fdfe073cab",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-11-26T18:10:24+08:00"
   },
   {
@@ -26292,27 +26292,6 @@
    "subcat": "",
    "city": "北京",
    "id": "f9f78a14a504",
-   "status": "已截止",
-   "fetched_at": "2026-10-28T12:01:20+08:00"
-  },
-  {
-   "title": "全自动免疫组化染色机2026-JQ06-W3257项目谈判邀请函",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30210.html",
-   "source": "301医院招标采购网",
-   "region": "北京",
-   "purchaser": "解放军总医院",
-   "publish_date": "2026-09-28",
-   "address": "北京",
-   "enrich": false,
-   "notice_type": "[招标公告]",
-   "category": "检验科",
-   "tags": [
-    "检验科",
-    "病理"
-   ],
-   "subcat": "免疫检验",
-   "city": "北京",
-   "id": "e0f87e7a9e4f",
    "status": "已截止",
    "fetched_at": "2026-10-28T12:01:20+08:00"
   }
