@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T05:19:19+08:00",
+ "updated_at": "2026-12-28T09:32:10+08:00",
  "count": 1316,
  "added": 1,
  "focus_categories": [
@@ -2225,8 +2225,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -2240,9 +2240,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-28T05:18:54+08:00"
+   "fetched_at": "2026-12-28T09:31:45+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -3627,7 +3627,7 @@
    "subcat": "",
    "city": "北京",
    "id": "7c63b86f6a80",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-16T10:34:12+08:00",
    "budget": "190万元",
    "deadline": "2026-12-28 09:00"
@@ -5322,7 +5322,7 @@
    "subcat": "",
    "city": "北京",
    "id": "3c310a67f084",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-07T19:23:07+08:00",
    "budget": "588.682776万元",
    "deadline": "2026-12-28 09:30"
@@ -5344,7 +5344,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "f95fddfde79c",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-07T19:23:07+08:00",
    "budget": "198万元",
    "deadline": "2026-12-28 09:30"
@@ -5366,7 +5366,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "e87220a0221b",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-07T19:23:07+08:00",
    "budget": "328.047678万元",
    "deadline": "2026-12-28 09:30"
@@ -5388,7 +5388,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "52399c52cf4e",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-07T19:23:07+08:00",
    "budget": "746.85662万元",
    "deadline": "2026-12-28 09:30"
