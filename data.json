@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T11:11:10+08:00",
- "count": 1322,
- "added": 1,
+ "updated_at": "2026-12-29T19:31:17+08:00",
+ "count": 1326,
+ "added": 5,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,86 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京市药品监督管理局政务服务中心编外聘用人员事项公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/645f92176b35477f80ce340dd79b8c7c.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市药品监督管理局政务服务中心",
+   "publish_date": "2026-12-29",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "2bc44b2db69a",
+   "status": "进行中",
+   "fetched_at": "2026-12-29T19:31:10+08:00",
+   "budget": "116.251617万元",
+   "deadline": "2027-01-19 09:30"
+  },
+  {
+   "title": "[公开]北京安贞医院手术医用设备购置项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/962370b1c99843bd920dec8f5ed3c6a9.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京安贞医院",
+   "publish_date": "2026-12-29",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "4cf166123758",
+   "status": "进行中",
+   "fetched_at": "2026-12-29T19:31:10+08:00",
+   "budget": "519.8万元",
+   "deadline": "2027-01-19 09:00"
+  },
+  {
+   "title": "[通州区]北京市公安局通州分局购置2027年涉毒人员检测耗材项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/e71836fb8d4a4e37a9a0c65ade9b8074.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市公安局通州分局（本级）",
+   "publish_date": "2026-12-29",
+   "address": "北京",
+   "enrich": true,
+   "category": "低值耗材",
+   "tags": [
+    "低值耗材"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "a2e62154adb2",
+   "status": "进行中",
+   "fetched_at": "2026-12-29T19:31:10+08:00",
+   "budget": "154.9万元",
+   "deadline": "2027-01-19 09:30"
+  },
+  {
+   "title": "[延庆区]北京市延庆区医院病区护理员和陪护人员服务项目竞争性磋商公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/b610cf18ccd74524b10947fd3bbcf325.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市延庆区医院（北京大学第三医院延庆医院）",
+   "publish_date": "2026-12-29",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "14e485a8934a",
+   "status": "进行中",
+   "fetched_at": "2026-12-29T19:31:10+08:00",
+   "budget": "225万元",
+   "deadline": "2027-01-11 09:00"
+  },
   {
    "title": "全自动化学发光免疫分析流水线项目谈判邀请函(2025-JQ06-W3495)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31075.html",
@@ -2352,7 +2432,7 @@
    "subcat": "",
    "city": "北京",
    "id": "6222dd728933",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-18T12:36:04+08:00",
    "budget": "160万元",
    "deadline": "2026-12-29 13:30"
@@ -2399,8 +2479,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -2414,9 +2494,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-29T11:10:49+08:00"
+   "fetched_at": "2026-12-29T19:31:10+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -5302,7 +5382,7 @@
    "subcat": "",
    "city": "北京",
    "id": "82882d4b273f",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-08T19:44:36+08:00",
    "budget": "320万元",
    "deadline": "2026-12-29 13:30"
