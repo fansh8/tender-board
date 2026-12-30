@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T15:46:06+08:00",
- "count": 1340,
- "added": 6,
+ "updated_at": "2026-12-30T23:54:47+08:00",
+ "count": 1349,
+ "added": 11,
  "focus_categories": [
   "检验科"
  ],
@@ -16,6 +16,194 @@
   "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/index_3.htm: HTTPError HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "[公开]北京市红十字血液中心物业服务招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/c2809a3c4814487390219c3007c87ced.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市红十字血液中心",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "后勤服务",
+   "tags": [
+    "后勤服务"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "5245393d66de",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "588.682776万元",
+   "deadline": "2027-01-20 09:30"
+  },
+  {
+   "title": "[公开]后勤保障项目—北京市医疗器械检验研究院2027年道路客运服务采购项目公开招标...",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/aa9b0b36a62642589d387b6b4e3fd562.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市医疗器械检验研究院（北京市医用生物防护装备检验研究中心）",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "检验科",
+   "tags": [
+    "检验科",
+    "医疗设备"
+   ],
+   "subcat": "检验试剂（通用）",
+   "city": "北京",
+   "id": "63a417703ec6",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "133.6万元",
+   "deadline": "2027-01-20 09:00"
+  },
+  {
+   "title": "[公开]北京同仁医院放疗配套设备采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/cd481d03738c4a9895d6bfdb93df4ec9.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属北京同仁医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "0523a378b647",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "290万元",
+   "deadline": "2027-01-21 10:30"
+  },
+  {
+   "title": "[公开]北京肿瘤医院医用设备购置采购项目（第3包）-招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/321b63fd37274051845581100881ed0d.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京肿瘤医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "9b2fdc29f812",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "370万元",
+   "deadline": "2027-01-21 13:30"
+  },
+  {
+   "title": "[公开]北京清华长庚医院工程中心科研设备购置项目第2包公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/0a21d7de366c4ad3919a17deb7e92f79.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京清华长庚医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "a2c97f26674e",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "120万元",
+   "deadline": "2027-01-20 09:30"
+  },
+  {
+   "title": "[大兴区]北京市大兴区瀛海镇社区卫生服务中心医用耗材采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/99871f74e6d54b90aad6acdaf48d5164.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市大兴区瀛海镇社区卫生服务中心",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "低值耗材",
+   "tags": [
+    "低值耗材"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "bd908b6c1d62",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "560万元",
+   "deadline": "2027-01-20 09:30"
+  },
+  {
+   "title": "[西城区]首都医科大学附属复兴医院购置半导体激光手术系统项目-公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/0ab1efbb0e864df1b9a46ca815c82ead.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "首都医科大学附属复兴医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "其他",
+   "tags": [],
+   "subcat": "",
+   "city": "北京",
+   "id": "438b9b25811c",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "180万元",
+   "deadline": "2027-01-20 13:30"
+  },
+  {
+   "title": "[房山区]房山区良乡医院租赁骨科复位手术机器人采购项目公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/26643659f36c49b687ec0108d03c0cf1.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市房山区良乡医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "骨科",
+   "tags": [
+    "骨科"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "682f5b208693",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "360万元",
+   "deadline": "2027-01-20 09:30"
+  },
+  {
+   "title": "[石景山区]五里坨精神卫生专科医院新院开办设备购置（行政后勤）公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/qjxxgg/qjzbgg/2026/12/d5419f5dadf44718820aba75e368b3fa.htm",
+   "source": "北京市政府采购网",
+   "region": "北京",
+   "purchaser": "北京市石景山区五里坨医院",
+   "publish_date": "2026-12-30",
+   "address": "北京",
+   "enrich": true,
+   "category": "医疗设备",
+   "tags": [
+    "医疗设备"
+   ],
+   "subcat": "",
+   "city": "北京",
+   "id": "ee41abcf9304",
+   "status": "进行中",
+   "fetched_at": "2026-12-30T23:54:33+08:00",
+   "budget": "299.0702万元",
+   "deadline": "2027-01-20 09:00"
+  },
   {
    "title": "电动骨科组织手术设备谈判邀请函(2026-JQ06-W3431)",
    "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31112.html",
@@ -2755,8 +2943,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -2770,9 +2958,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2026-12-30T15:45:57+08:00"
+   "fetched_at": "2026-12-30T23:54:33+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
