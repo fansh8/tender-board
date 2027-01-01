@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:27:20+08:00",
+ "updated_at": "2027-01-02T04:19:58+08:00",
  "count": 1376,
  "added": 3,
  "focus_categories": [
@@ -336,8 +336,8 @@
    "deadline": "2027-01-21 09:30"
   },
   {
-   "title": "磁刺激仪项目谈判邀请函(2026-JQ06-W3458)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31149.html",
+   "title": "磁刺激仪项目谈判邀请函(2026-JQ06-W3220)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-31148.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -349,13 +349,13 @@
    "tags": [],
    "subcat": "",
    "city": "北京",
-   "id": "55a026d108fd",
+   "id": "e0fbb308a36c",
    "status": "进行中",
-   "fetched_at": "2027-01-01T20:27:05+08:00"
+   "fetched_at": "2027-01-02T04:19:42+08:00"
   },
   {
-   "title": "[公开]北京清华长庚医院工程中心科研设备购置项目第1包公开招标公告",
-   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/be8ab7e3d565488c94dd80379e58a349.htm",
+   "title": "[公开]北京清华长庚医院工程中心科研设备购置项目第2包公开招标公告",
+   "url": "http://www.ccgp-beijing.gov.cn/xxgg/sjxxgg/zbgg/2026/12/0a21d7de366c4ad3919a17deb7e92f79.htm",
    "source": "北京市政府采购网",
    "region": "北京",
    "purchaser": "北京清华长庚医院",
@@ -368,10 +368,10 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "6685928cdc36",
+   "id": "a2c97f26674e",
    "status": "进行中",
-   "fetched_at": "2027-01-01T20:27:05+08:00",
-   "budget": "755.01万元",
+   "fetched_at": "2027-01-02T04:19:42+08:00",
+   "budget": "120万元",
    "deadline": "2027-01-20 09:30"
   },
   {
@@ -3466,8 +3466,8 @@
    "deadline": "2027-01-11 09:00"
   },
   {
-   "title": "监护仪项目谈判邀请函(2026-JQ06-W3453)",
-   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30916.html",
+   "title": "监护仪项目谈判邀请函(2026-JQ06-W3470)",
+   "url": "https://zbcg.301hospital.com.cn/Admin-Portal-details-article_id-30917.html",
    "source": "301医院招标采购网",
    "region": "北京",
    "purchaser": "解放军总医院",
@@ -3481,9 +3481,9 @@
    ],
    "subcat": "",
    "city": "北京",
-   "id": "7b4178ed2b25",
+   "id": "3a1e9c863f97",
    "status": "进行中",
-   "fetched_at": "2027-01-01T20:27:05+08:00"
+   "fetched_at": "2027-01-02T04:19:42+08:00"
   },
   {
    "title": "手术床项目谈判邀请函(2026-JQ06-W3484)",
@@ -7332,7 +7332,7 @@
    "subcat": "",
    "city": "北京",
    "id": "10349f1d6222",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7350,7 +7350,7 @@
    "subcat": "",
    "city": "北京",
    "id": "e46daa430d80",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7368,7 +7368,7 @@
    "subcat": "",
    "city": "北京",
    "id": "440ad138c9f2",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7388,7 +7388,7 @@
    "subcat": "检验试剂（通用）",
    "city": "北京",
    "id": "20b48b92336a",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7409,7 +7409,7 @@
    "subcat": "",
    "city": "北京",
    "id": "74cb83287172",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7429,7 +7429,7 @@
    "subcat": "血气与电解质",
    "city": "北京",
    "id": "27000fc694ac",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7447,7 +7447,7 @@
    "subcat": "",
    "city": "北京",
    "id": "9661bc9d2128",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7465,7 +7465,7 @@
    "subcat": "",
    "city": "北京",
    "id": "3fb9e6b9b217",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7483,7 +7483,7 @@
    "subcat": "",
    "city": "北京",
    "id": "e3915681a314",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7501,7 +7501,7 @@
    "subcat": "",
    "city": "北京",
    "id": "cf729b6ec17a",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
@@ -7519,7 +7519,7 @@
    "subcat": "",
    "city": "北京",
    "id": "928dae98ab97",
-   "status": "进行中",
+   "status": "已截止",
    "fetched_at": "2026-12-03T12:44:18+08:00"
   },
   {
